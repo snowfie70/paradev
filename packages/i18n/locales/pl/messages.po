@@ -1163,14 +1163,11 @@ msgstr "Motyw {kindLabel}"
 msgid "{label} access to {pluginName}"
 msgstr "Dostęp roli {label} do {pluginName}"
 
-msgid "{label} left"
-msgstr "Pozostało {label}"
-
 msgid "{label} quota used: {summary}. Open usage settings"
 msgstr "Wykorzystany limit {label}: {summary}. Otwórz ustawienia użycia"
 
-msgid "{left}% left"
-msgstr "Pozostało {left}%"
+msgid "{label} used"
+msgstr "{label}: zużyto"
 
 msgid "{level} · {gate} · {statusLabel}"
 msgstr "{level} · {gate} · {statusLabel}"
@@ -6226,6 +6223,9 @@ msgstr "Nie udało się wylistować katalogu"
 msgid "Could not load agents from {0}"
 msgstr "Nie udało się wczytać agentów z {0}"
 
+msgid "Could not load API keys."
+msgstr "Nie udało się wczytać kluczy API."
+
 msgid "Could not load billing."
 msgstr "Nie udało się wczytać rozliczeń."
 
@@ -6238,17 +6238,29 @@ msgstr "Nie udało się wczytać środowisk."
 msgid "Could not load image"
 msgstr "Nie udało się załadować obrazu"
 
+msgid "Could not load invitations."
+msgstr "Nie udało się wczytać zaproszeń."
+
 msgid "Could not load members."
 msgstr "Nie udało się wczytać członków."
 
 msgid "Could not load plans."
 msgstr "Nie udało się wczytać planów."
 
+msgid "Could not load plugins."
+msgstr "Nie udało się wczytać wtyczek."
+
 msgid "Could not load plugins. Check your connection and try again."
 msgstr "Nie udało się wczytać wtyczek. Sprawdź połączenie i spróbuj ponownie."
 
 msgid "Could not load presets from the host"
 msgstr "Nie udało się wczytać presetów z hosta"
+
+msgid "Could not load repositories."
+msgstr "Nie udało się wczytać repozytoriów."
+
+msgid "Could not load teams."
+msgstr "Nie udało się wczytać zespołów."
 
 msgid "Could not load this diff"
 msgstr "Nie udało się wczytać tych różnic"
@@ -6261,6 +6273,9 @@ msgstr "Nie udało się wczytać tego pull requesta."
 
 msgid "Could not load your agent accounts."
 msgstr "Nie udało się wczytać kont agentów."
+
+msgid "Could not load your GitHub connection"
+msgstr "Nie udało się wczytać połączenia z GitHubem"
 
 msgid "Could not load your machines"
 msgstr "Nie udało się wczytać Twoich maszyn"
@@ -8271,9 +8286,6 @@ msgstr "Upuść, aby załączyć"
 
 msgid "Drop to import"
 msgstr "Upuść, aby zaimportować"
-
-msgid "Drop to pin"
-msgstr "Upuść, aby przypiąć"
 
 msgid "Drop to unpin"
 msgstr "Upuść, aby odpiąć"
@@ -12554,9 +12566,6 @@ msgstr "Zarządzaj planem"
 msgid "Manage plugins…"
 msgstr "Zarządzaj wtyczkami…"
 
-msgid "Manage sessions"
-msgstr "Zarządzaj sesjami"
-
 msgid "Manage tasks from Slack conversations."
 msgstr "Zarządzaj zadaniami z rozmów na Slacku."
 
@@ -14092,9 +14101,6 @@ msgstr "Żadne stanowisko do mnie nie pasuje. Czy mimo to warto się odezwać?"
 
 msgid "No runs yet"
 msgstr "Brak uruchomień"
-
-msgid "No saved workspaces"
-msgstr "Brak zapisanych obszarów roboczych"
 
 msgid "No screenshots yet"
 msgstr "Brak zrzutów ekranu"
@@ -21702,6 +21708,9 @@ msgstr "Połączenie zostało zamknięte"
 msgid "The connection was lost."
 msgstr "Połączenie zostało przerwane."
 
+msgid "The current build has no template to build on; restore an earlier build, then build again"
+msgstr "Bieżąca kompilacja nie ma szablonu, na którym można budować; przywróć wcześniejszą kompilację, a następnie zbuduj ponownie"
+
 msgid "The current prompt will be replaced with the selected version. A new \"Restored\" entry will be added to history so you can undo this."
 msgstr "Bieżący prompt zostanie zastąpiony wybraną wersją. W historii pojawi się nowy wpis „Przywrócona”, dzięki czemu można to cofnąć."
 
@@ -22054,6 +22063,9 @@ msgstr "Zespół"
 msgid "The team invitation has either expired or doesn't exist. Request a new link from the team owner or check the URL to make sure it is entered correctly."
 msgstr "Zaproszenie do zespołu wygasło lub nie istnieje. Poproś właściciela zespołu o nowy link albo sprawdź, czy adres URL jest poprawny."
 
+msgid "The template for new workspaces could not be made; the current build was kept"
+msgstr "Nie udało się utworzyć szablonu dla nowych obszarów roboczych; bieżąca kompilacja została zachowana"
+
 msgid "The title shows everywhere this page is listed and in its link preview."
 msgstr "Tytuł pojawia się wszędzie tam, gdzie ta strona jest wymieniona, oraz w podglądzie linku."
 
@@ -22307,6 +22319,9 @@ msgstr "To środowisko nie ma repozytoriów. Utwórz w Ustawieniach środowisko 
 
 msgid "This environment opens {environmentRepository}, not {repository}"
 msgstr "To środowisko otwiera {environmentRepository}, a nie {repository}"
+
+msgid "This environment's current build has no template for new workspaces. Restore an earlier build in the environment's history, then start the workspace again"
+msgstr "Bieżąca kompilacja tego środowiska nie ma szablonu dla nowych obszarów roboczych. Przywróć wcześniejszą kompilację z historii środowiska, a następnie uruchom obszar roboczy ponownie"
 
 msgid "this file"
 msgstr "ten plik"
@@ -22632,6 +22647,9 @@ msgstr "Ten obszar roboczy nie był używany w tym okresie."
 
 msgid "This workspace isn't on a host this app can reach."
 msgstr "Ten obszar roboczy nie znajduje się na hoście dostępnym dla tej aplikacji."
+
+msgid "This workspace keeps its files on the old storage layout, so it cannot be saved as an environment. Start a new workspace and save that one instead"
+msgstr "Ten obszar roboczy przechowuje pliki w starym układzie pamięci, więc nie można go zapisać jako środowiska. Uruchom nowy obszar roboczy i zapisz zamiast tego ten"
 
 msgid "This workspace may have been removed, or you no longer have access to it."
 msgstr "Ten obszar roboczy mógł zostać usunięty albo nie masz już do niego dostępu."

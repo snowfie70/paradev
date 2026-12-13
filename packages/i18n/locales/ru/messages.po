@@ -1163,14 +1163,11 @@ msgstr "{kindLabel} тема"
 msgid "{label} access to {pluginName}"
 msgstr "Доступ роли {label} к {pluginName}"
 
-msgid "{label} left"
-msgstr "Осталось {label}"
-
 msgid "{label} quota used: {summary}. Open usage settings"
 msgstr "Использовано лимита {label}: {summary}. Открыть настройки использования"
 
-msgid "{left}% left"
-msgstr "Осталось {left}%"
+msgid "{label} used"
+msgstr "{label}: расход"
 
 msgid "{level} · {gate} · {statusLabel}"
 msgstr "{level} · {gate} · {statusLabel}"
@@ -6226,6 +6223,9 @@ msgstr "Не удалось прочитать содержимое папки"
 msgid "Could not load agents from {0}"
 msgstr "Не удалось загрузить агентов с {0}"
 
+msgid "Could not load API keys."
+msgstr "Не удалось загрузить ключи API."
+
 msgid "Could not load billing."
 msgstr "Не удалось загрузить данные об оплате."
 
@@ -6238,17 +6238,29 @@ msgstr "Не удалось загрузить окружения."
 msgid "Could not load image"
 msgstr "Не удалось загрузить изображение"
 
+msgid "Could not load invitations."
+msgstr "Не удалось загрузить приглашения."
+
 msgid "Could not load members."
 msgstr "Не удалось загрузить участников."
 
 msgid "Could not load plans."
 msgstr "Не удалось загрузить тарифы."
 
+msgid "Could not load plugins."
+msgstr "Не удалось загрузить плагины."
+
 msgid "Could not load plugins. Check your connection and try again."
 msgstr "Не удалось загрузить плагины. Проверьте подключение и попробуйте снова."
 
 msgid "Could not load presets from the host"
 msgstr "Не удалось загрузить пресеты с хоста"
+
+msgid "Could not load repositories."
+msgstr "Не удалось загрузить репозитории."
+
+msgid "Could not load teams."
+msgstr "Не удалось загрузить команды."
 
 msgid "Could not load this diff"
 msgstr "Не удалось загрузить этот diff"
@@ -6261,6 +6273,9 @@ msgstr "Не удалось загрузить этот пул-реквест."
 
 msgid "Could not load your agent accounts."
 msgstr "Не удалось загрузить аккаунты агентов."
+
+msgid "Could not load your GitHub connection"
+msgstr "Не удалось загрузить подключение к GitHub"
 
 msgid "Could not load your machines"
 msgstr "Не удалось загрузить ваши машины"
@@ -8271,9 +8286,6 @@ msgstr "Перетащите, чтобы прикрепить"
 
 msgid "Drop to import"
 msgstr "Перетащите, чтобы импортировать"
-
-msgid "Drop to pin"
-msgstr "Перетащите, чтобы закрепить"
 
 msgid "Drop to unpin"
 msgstr "Перетащите, чтобы открепить"
@@ -12554,9 +12566,6 @@ msgstr "Управление тарифом"
 msgid "Manage plugins…"
 msgstr "Управление плагинами…"
 
-msgid "Manage sessions"
-msgstr "Управление сессиями"
-
 msgid "Manage tasks from Slack conversations."
 msgstr "Управляйте задачами из обсуждений в Slack."
 
@@ -14092,9 +14101,6 @@ msgstr "Мне не подходит ни одна вакансия. Стоит 
 
 msgid "No runs yet"
 msgstr "Запусков пока нет"
-
-msgid "No saved workspaces"
-msgstr "Нет сохранённых рабочих областей"
 
 msgid "No screenshots yet"
 msgstr "Скриншотов пока нет"
@@ -21702,6 +21708,9 @@ msgstr "Соединение было закрыто"
 msgid "The connection was lost."
 msgstr "Соединение потеряно."
 
+msgid "The current build has no template to build on; restore an earlier build, then build again"
+msgstr "У текущей сборки нет шаблона, на основе которого можно собирать; восстановите более раннюю сборку, затем соберите снова"
+
 msgid "The current prompt will be replaced with the selected version. A new \"Restored\" entry will be added to history so you can undo this."
 msgstr "Текущий промпт будет заменён выбранной версией. В историю добавится запись «Восстановлено», чтобы это можно было отменить."
 
@@ -22054,6 +22063,9 @@ msgstr "Команда"
 msgid "The team invitation has either expired or doesn't exist. Request a new link from the team owner or check the URL to make sure it is entered correctly."
 msgstr "Приглашение в команду истекло или не существует. Запросите новую ссылку у владельца команды или проверьте правильность URL."
 
+msgid "The template for new workspaces could not be made; the current build was kept"
+msgstr "Не удалось создать шаблон для новых рабочих пространств; текущая сборка сохранена"
+
 msgid "The title shows everywhere this page is listed and in its link preview."
 msgstr "Заголовок отображается везде, где указана эта страница, и в превью ссылки."
 
@@ -22307,6 +22319,9 @@ msgstr "В этом окружении нет репозиториев. Созд
 
 msgid "This environment opens {environmentRepository}, not {repository}"
 msgstr "Это окружение открывает {environmentRepository}, а не {repository}"
+
+msgid "This environment's current build has no template for new workspaces. Restore an earlier build in the environment's history, then start the workspace again"
+msgstr "У текущей сборки этого окружения нет шаблона для новых рабочих пространств. Восстановите более раннюю сборку в истории окружения, затем снова запустите рабочее пространство"
 
 msgid "this file"
 msgstr "этот файл"
@@ -22632,6 +22647,9 @@ msgstr "У этой рабочей области нет использован�
 
 msgid "This workspace isn't on a host this app can reach."
 msgstr "Это рабочее пространство находится на хосте, недоступном для приложения."
+
+msgid "This workspace keeps its files on the old storage layout, so it cannot be saved as an environment. Start a new workspace and save that one instead"
+msgstr "Это рабочее пространство хранит файлы в старой структуре хранилища, поэтому его нельзя сохранить как окружение. Запустите новое рабочее пространство и сохраните его"
 
 msgid "This workspace may have been removed, or you no longer have access to it."
 msgstr "Возможно, эта рабочая область удалена или у вас больше нет к ней доступа."

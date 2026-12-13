@@ -1163,14 +1163,11 @@ msgstr "{kindLabel} theme"
 msgid "{label} access to {pluginName}"
 msgstr "{label} access to {pluginName}"
 
-msgid "{label} left"
-msgstr "{label} left"
-
 msgid "{label} quota used: {summary}. Open usage settings"
 msgstr "{label} quota used: {summary}. Open usage settings"
 
-msgid "{left}% left"
-msgstr "{left}% left"
+msgid "{label} used"
+msgstr "{label} used"
 
 msgid "{level} · {gate} · {statusLabel}"
 msgstr "{level} · {gate} · {statusLabel}"
@@ -6226,6 +6223,9 @@ msgstr "Could not list directory"
 msgid "Could not load agents from {0}"
 msgstr "Could not load agents from {0}"
 
+msgid "Could not load API keys."
+msgstr "Could not load API keys."
+
 msgid "Could not load billing."
 msgstr "Could not load billing."
 
@@ -6238,17 +6238,29 @@ msgstr "Could not load environments."
 msgid "Could not load image"
 msgstr "Could not load image"
 
+msgid "Could not load invitations."
+msgstr "Could not load invitations."
+
 msgid "Could not load members."
 msgstr "Could not load members."
 
 msgid "Could not load plans."
 msgstr "Could not load plans."
 
+msgid "Could not load plugins."
+msgstr "Could not load plugins."
+
 msgid "Could not load plugins. Check your connection and try again."
 msgstr "Could not load plugins. Check your connection and try again."
 
 msgid "Could not load presets from the host"
 msgstr "Could not load presets from the host"
+
+msgid "Could not load repositories."
+msgstr "Could not load repositories."
+
+msgid "Could not load teams."
+msgstr "Could not load teams."
 
 msgid "Could not load this diff"
 msgstr "Could not load this diff"
@@ -6261,6 +6273,9 @@ msgstr "Could not load this pull request."
 
 msgid "Could not load your agent accounts."
 msgstr "Could not load your agent accounts."
+
+msgid "Could not load your GitHub connection"
+msgstr "Could not load your GitHub connection"
 
 msgid "Could not load your machines"
 msgstr "Could not load your machines"
@@ -8271,9 +8286,6 @@ msgstr "Drop to attach"
 
 msgid "Drop to import"
 msgstr "Drop to import"
-
-msgid "Drop to pin"
-msgstr "Drop to pin"
 
 msgid "Drop to unpin"
 msgstr "Drop to unpin"
@@ -12554,9 +12566,6 @@ msgstr "Manage Plan"
 msgid "Manage plugins…"
 msgstr "Manage plugins…"
 
-msgid "Manage sessions"
-msgstr "Manage sessions"
-
 msgid "Manage tasks from Slack conversations."
 msgstr "Manage tasks from Slack conversations."
 
@@ -14092,9 +14101,6 @@ msgstr "No role fits me. Should I still reach out?"
 
 msgid "No runs yet"
 msgstr "No runs yet"
-
-msgid "No saved workspaces"
-msgstr "No saved workspaces"
 
 msgid "No screenshots yet"
 msgstr "No screenshots yet"
@@ -21702,6 +21708,9 @@ msgstr "The connection was closed"
 msgid "The connection was lost."
 msgstr "The connection was lost."
 
+msgid "The current build has no template to build on; restore an earlier build, then build again"
+msgstr "The current build has no template to build on; restore an earlier build, then build again"
+
 msgid "The current prompt will be replaced with the selected version. A new \"Restored\" entry will be added to history so you can undo this."
 msgstr "The current prompt will be replaced with the selected version. A new \"Restored\" entry will be added to history so you can undo this."
 
@@ -22054,6 +22063,9 @@ msgstr "The team"
 msgid "The team invitation has either expired or doesn't exist. Request a new link from the team owner or check the URL to make sure it is entered correctly."
 msgstr "The team invitation has either expired or doesn't exist. Request a new link from the team owner or check the URL to make sure it is entered correctly."
 
+msgid "The template for new workspaces could not be made; the current build was kept"
+msgstr "The template for new workspaces could not be made; the current build was kept"
+
 msgid "The title shows everywhere this page is listed and in its link preview."
 msgstr "The title shows everywhere this page is listed and in its link preview."
 
@@ -22307,6 +22319,9 @@ msgstr "This environment has no repositories. Create an environment with reposit
 
 msgid "This environment opens {environmentRepository}, not {repository}"
 msgstr "This environment opens {environmentRepository}, not {repository}"
+
+msgid "This environment's current build has no template for new workspaces. Restore an earlier build in the environment's history, then start the workspace again"
+msgstr "This environment's current build has no template for new workspaces. Restore an earlier build in the environment's history, then start the workspace again"
 
 msgid "this file"
 msgstr "this file"
@@ -22632,6 +22647,9 @@ msgstr "This workspace has no usage in this period."
 
 msgid "This workspace isn't on a host this app can reach."
 msgstr "This workspace isn't on a host this app can reach."
+
+msgid "This workspace keeps its files on the old storage layout, so it cannot be saved as an environment. Start a new workspace and save that one instead"
+msgstr "This workspace keeps its files on the old storage layout, so it cannot be saved as an environment. Start a new workspace and save that one instead"
 
 msgid "This workspace may have been removed, or you no longer have access to it."
 msgstr "This workspace may have been removed, or you no longer have access to it."

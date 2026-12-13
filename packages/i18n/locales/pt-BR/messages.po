@@ -1163,14 +1163,11 @@ msgstr "Tema {kindLabel}"
 msgid "{label} access to {pluginName}"
 msgstr "Acesso de {label} a {pluginName}"
 
-msgid "{label} left"
-msgstr "{label} restante"
-
 msgid "{label} quota used: {summary}. Open usage settings"
 msgstr "Cota usada de {label}: {summary}. Abrir configurações de uso"
 
-msgid "{left}% left"
-msgstr "{left}% restante"
+msgid "{label} used"
+msgstr "{label} usado"
 
 msgid "{level} · {gate} · {statusLabel}"
 msgstr "{level} · {gate} · {statusLabel}"
@@ -6226,6 +6223,9 @@ msgstr "Não foi possível listar o diretório"
 msgid "Could not load agents from {0}"
 msgstr "Não foi possível carregar os agentes de {0}"
 
+msgid "Could not load API keys."
+msgstr "Não foi possível carregar as chaves de API."
+
 msgid "Could not load billing."
 msgstr "Não foi possível carregar o faturamento."
 
@@ -6238,17 +6238,29 @@ msgstr "Não foi possível carregar os ambientes."
 msgid "Could not load image"
 msgstr "Não foi possível carregar a imagem"
 
+msgid "Could not load invitations."
+msgstr "Não foi possível carregar os convites."
+
 msgid "Could not load members."
 msgstr "Não foi possível carregar os membros."
 
 msgid "Could not load plans."
 msgstr "Não foi possível carregar os planos."
 
+msgid "Could not load plugins."
+msgstr "Não foi possível carregar os plugins."
+
 msgid "Could not load plugins. Check your connection and try again."
 msgstr "Não foi possível carregar os plugins. Verifique sua conexão e tente novamente."
 
 msgid "Could not load presets from the host"
 msgstr "Não foi possível carregar os presets do host"
+
+msgid "Could not load repositories."
+msgstr "Não foi possível carregar os repositórios."
+
+msgid "Could not load teams."
+msgstr "Não foi possível carregar as equipes."
 
 msgid "Could not load this diff"
 msgstr "Não foi possível carregar este diff"
@@ -6261,6 +6273,9 @@ msgstr "Não foi possível carregar este pull request."
 
 msgid "Could not load your agent accounts."
 msgstr "Não foi possível carregar as contas dos seus agentes."
+
+msgid "Could not load your GitHub connection"
+msgstr "Não foi possível carregar sua conexão com o GitHub"
 
 msgid "Could not load your machines"
 msgstr "Não foi possível carregar suas máquinas"
@@ -8271,9 +8286,6 @@ msgstr "Solte para anexar"
 
 msgid "Drop to import"
 msgstr "Solte para importar"
-
-msgid "Drop to pin"
-msgstr "Solte para fixar"
 
 msgid "Drop to unpin"
 msgstr "Solte para desafixar"
@@ -12554,9 +12566,6 @@ msgstr "Gerenciar plano"
 msgid "Manage plugins…"
 msgstr "Gerenciar plugins…"
 
-msgid "Manage sessions"
-msgstr "Gerenciar sessões"
-
 msgid "Manage tasks from Slack conversations."
 msgstr "Gerencie tarefas a partir de conversas do Slack."
 
@@ -14092,9 +14101,6 @@ msgstr "Nenhuma vaga combina comigo. Ainda assim devo entrar em contato?"
 
 msgid "No runs yet"
 msgstr "Nenhuma execução ainda"
-
-msgid "No saved workspaces"
-msgstr "Nenhuma área de trabalho salva"
 
 msgid "No screenshots yet"
 msgstr "Nenhuma captura de tela ainda"
@@ -21702,6 +21708,9 @@ msgstr "A conexão foi fechada"
 msgid "The connection was lost."
 msgstr "A conexão caiu."
 
+msgid "The current build has no template to build on; restore an earlier build, then build again"
+msgstr "O build atual não tem um modelo sobre o qual compilar; restaure um build anterior e compile novamente"
+
 msgid "The current prompt will be replaced with the selected version. A new \"Restored\" entry will be added to history so you can undo this."
 msgstr "O prompt atual será substituído pela versão selecionada. Uma nova entrada \"Restaurado\" será adicionada ao histórico para você poder desfazer."
 
@@ -22054,6 +22063,9 @@ msgstr "A equipe"
 msgid "The team invitation has either expired or doesn't exist. Request a new link from the team owner or check the URL to make sure it is entered correctly."
 msgstr "O convite da equipe expirou ou não existe. Peça um novo link a quem é dono da equipe ou confira se a URL está correta."
 
+msgid "The template for new workspaces could not be made; the current build was kept"
+msgstr "Não foi possível criar o modelo para novos espaços de trabalho; o build atual foi mantido"
+
 msgid "The title shows everywhere this page is listed and in its link preview."
 msgstr "O título aparece em todos os lugares onde esta página é listada e na prévia do link."
 
@@ -22307,6 +22319,9 @@ msgstr "Este ambiente não tem repositórios. Crie um ambiente com repositórios
 
 msgid "This environment opens {environmentRepository}, not {repository}"
 msgstr "Este ambiente abre {environmentRepository}, não {repository}"
+
+msgid "This environment's current build has no template for new workspaces. Restore an earlier build in the environment's history, then start the workspace again"
+msgstr "O build atual deste ambiente não tem um modelo para novos espaços de trabalho. Restaure um build anterior no histórico do ambiente e inicie o espaço de trabalho novamente"
 
 msgid "this file"
 msgstr "este arquivo"
@@ -22632,6 +22647,9 @@ msgstr "Esta área de trabalho não teve uso neste período."
 
 msgid "This workspace isn't on a host this app can reach."
 msgstr "Este workspace não está em um host que este app consiga acessar."
+
+msgid "This workspace keeps its files on the old storage layout, so it cannot be saved as an environment. Start a new workspace and save that one instead"
+msgstr "Este espaço de trabalho guarda os arquivos no layout de armazenamento antigo, então não pode ser salvo como ambiente. Inicie um novo espaço de trabalho e salve esse no lugar"
 
 msgid "This workspace may have been removed, or you no longer have access to it."
 msgstr "Esta área de trabalho pode ter sido removida ou você não tem mais acesso a ela."

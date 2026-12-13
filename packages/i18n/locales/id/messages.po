@@ -1163,14 +1163,11 @@ msgstr "Tema {kindLabel}"
 msgid "{label} access to {pluginName}"
 msgstr "Akses {label} ke {pluginName}"
 
-msgid "{label} left"
-msgstr "Sisa {label}"
-
 msgid "{label} quota used: {summary}. Open usage settings"
 msgstr "Kuota {label} terpakai: {summary}. Buka pengaturan penggunaan"
 
-msgid "{left}% left"
-msgstr "Sisa {left}%"
+msgid "{label} used"
+msgstr "{label} terpakai"
 
 msgid "{level} · {gate} · {statusLabel}"
 msgstr "{level} · {gate} · {statusLabel}"
@@ -6226,6 +6223,9 @@ msgstr "Tidak bisa menampilkan isi direktori"
 msgid "Could not load agents from {0}"
 msgstr "Tidak bisa memuat agen dari {0}"
 
+msgid "Could not load API keys."
+msgstr "Tidak dapat memuat kunci API."
+
 msgid "Could not load billing."
 msgstr "Tidak dapat memuat penagihan."
 
@@ -6238,17 +6238,29 @@ msgstr "Tidak dapat memuat environment."
 msgid "Could not load image"
 msgstr "Gambar tidak dapat dimuat"
 
+msgid "Could not load invitations."
+msgstr "Tidak dapat memuat undangan."
+
 msgid "Could not load members."
 msgstr "Tidak dapat memuat anggota."
 
 msgid "Could not load plans."
 msgstr "Tidak dapat memuat paket."
 
+msgid "Could not load plugins."
+msgstr "Tidak dapat memuat plugin."
+
 msgid "Could not load plugins. Check your connection and try again."
 msgstr "Tidak dapat memuat plugin. Periksa koneksi Anda dan coba lagi."
 
 msgid "Could not load presets from the host"
 msgstr "Tidak bisa memuat preset dari host"
+
+msgid "Could not load repositories."
+msgstr "Tidak dapat memuat repositori."
+
+msgid "Could not load teams."
+msgstr "Tidak dapat memuat tim."
 
 msgid "Could not load this diff"
 msgstr "Tidak bisa memuat diff ini"
@@ -6261,6 +6273,9 @@ msgstr "Tidak bisa memuat pull request ini."
 
 msgid "Could not load your agent accounts."
 msgstr "Tidak dapat memuat akun agen Anda."
+
+msgid "Could not load your GitHub connection"
+msgstr "Tidak dapat memuat koneksi GitHub Anda"
 
 msgid "Could not load your machines"
 msgstr "Tidak bisa memuat mesin Anda"
@@ -8271,9 +8286,6 @@ msgstr "Lepas untuk melampirkan"
 
 msgid "Drop to import"
 msgstr "Lepas untuk mengimpor"
-
-msgid "Drop to pin"
-msgstr "Lepas untuk menyematkan"
 
 msgid "Drop to unpin"
 msgstr "Lepas untuk melepas sematan"
@@ -12554,9 +12566,6 @@ msgstr "Kelola Paket"
 msgid "Manage plugins…"
 msgstr "Kelola plugin…"
 
-msgid "Manage sessions"
-msgstr "Kelola sesi"
-
 msgid "Manage tasks from Slack conversations."
 msgstr "Kelola tugas dari percakapan Slack."
 
@@ -14092,9 +14101,6 @@ msgstr "Tidak ada posisi yang cocok untuk saya. Apakah saya tetap boleh menghubu
 
 msgid "No runs yet"
 msgstr "Belum ada run"
-
-msgid "No saved workspaces"
-msgstr "Tidak ada workspace tersimpan"
 
 msgid "No screenshots yet"
 msgstr "Belum ada tangkapan layar"
@@ -21702,6 +21708,9 @@ msgstr "Koneksinya ditutup"
 msgid "The connection was lost."
 msgstr "Koneksi terputus."
 
+msgid "The current build has no template to build on; restore an earlier build, then build again"
+msgstr "Build saat ini tidak memiliki templat sebagai dasar build; pulihkan build sebelumnya, lalu build lagi"
+
 msgid "The current prompt will be replaced with the selected version. A new \"Restored\" entry will be added to history so you can undo this."
 msgstr "Prompt saat ini akan diganti dengan versi yang dipilih. Entri \"Dipulihkan\" yang baru akan ditambahkan ke riwayat sehingga Anda bisa membatalkannya."
 
@@ -22054,6 +22063,9 @@ msgstr "Tim"
 msgid "The team invitation has either expired or doesn't exist. Request a new link from the team owner or check the URL to make sure it is entered correctly."
 msgstr "Undangan tim ini sudah kedaluwarsa atau tidak ada. Minta tautan baru dari pemilik tim atau periksa URL-nya sudah benar."
 
+msgid "The template for new workspaces could not be made; the current build was kept"
+msgstr "Templat untuk ruang kerja baru tidak dapat dibuat; build saat ini dipertahankan"
+
 msgid "The title shows everywhere this page is listed and in its link preview."
 msgstr "Judul muncul di semua tempat halaman ini terdaftar dan di pratinjau tautannya."
 
@@ -22307,6 +22319,9 @@ msgstr "Environment ini tidak memiliki repositori. Buat environment dengan repos
 
 msgid "This environment opens {environmentRepository}, not {repository}"
 msgstr "Lingkungan ini membuka {environmentRepository}, bukan {repository}"
+
+msgid "This environment's current build has no template for new workspaces. Restore an earlier build in the environment's history, then start the workspace again"
+msgstr "Build saat ini dari lingkungan ini tidak memiliki templat untuk ruang kerja baru. Pulihkan build sebelumnya di riwayat lingkungan, lalu mulai ruang kerja lagi"
 
 msgid "this file"
 msgstr "file ini"
@@ -22632,6 +22647,9 @@ msgstr "Workspace ini tidak memiliki penggunaan pada periode ini."
 
 msgid "This workspace isn't on a host this app can reach."
 msgstr "Workspace ini tidak berada di host yang dapat dijangkau aplikasi ini."
+
+msgid "This workspace keeps its files on the old storage layout, so it cannot be saved as an environment. Start a new workspace and save that one instead"
+msgstr "Ruang kerja ini menyimpan filenya dengan tata letak penyimpanan lama, sehingga tidak dapat disimpan sebagai lingkungan. Mulai ruang kerja baru dan simpan ruang kerja itu sebagai gantinya"
 
 msgid "This workspace may have been removed, or you no longer have access to it."
 msgstr "Workspace ini mungkin sudah dihapus, atau Anda sudah tidak punya akses ke sana."

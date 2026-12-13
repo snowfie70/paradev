@@ -1157,14 +1157,11 @@ msgstr "Тема: {kindLabel}"
 msgid "{label} access to {pluginName}"
 msgstr "Доступ ролі {label} до {pluginName}"
 
-msgid "{label} left"
-msgstr "Залишилось {label}"
-
 msgid "{label} quota used: {summary}. Open usage settings"
 msgstr "Використано ліміту {label}: {summary}. Відкрити налаштування використання"
 
-msgid "{left}% left"
-msgstr "Залишилось {left}%"
+msgid "{label} used"
+msgstr "{label}: витрати"
 
 msgid "{level} · {gate} · {statusLabel}"
 msgstr "{level} · {gate} · {statusLabel}"
@@ -6220,6 +6217,9 @@ msgstr "Не вдалося отримати вміст папки"
 msgid "Could not load agents from {0}"
 msgstr "Не вдалося завантажити агентів з {0}"
 
+msgid "Could not load API keys."
+msgstr "Не вдалося завантажити ключі API."
+
 msgid "Could not load billing."
 msgstr "Не вдалося завантажити дані про оплату."
 
@@ -6232,17 +6232,29 @@ msgstr "Не вдалося завантажити середовища."
 msgid "Could not load image"
 msgstr "Не вдалося завантажити зображення"
 
+msgid "Could not load invitations."
+msgstr "Не вдалося завантажити запрошення."
+
 msgid "Could not load members."
 msgstr "Не вдалося завантажити учасників."
 
 msgid "Could not load plans."
 msgstr "Не вдалося завантажити тарифи."
 
+msgid "Could not load plugins."
+msgstr "Не вдалося завантажити плагіни."
+
 msgid "Could not load plugins. Check your connection and try again."
 msgstr "Не вдалося завантажити плагіни. Перевірте з'єднання та спробуйте ще раз."
 
 msgid "Could not load presets from the host"
 msgstr "Не вдалося завантажити пресети з хоста"
+
+msgid "Could not load repositories."
+msgstr "Не вдалося завантажити репозиторії."
+
+msgid "Could not load teams."
+msgstr "Не вдалося завантажити команди."
 
 msgid "Could not load this diff"
 msgstr "Не вдалося завантажити цей diff"
@@ -6255,6 +6267,9 @@ msgstr "Не вдалося завантажити цей пул-реквест.
 
 msgid "Could not load your agent accounts."
 msgstr "Не вдалося завантажити облікові записи агентів."
+
+msgid "Could not load your GitHub connection"
+msgstr "Не вдалося завантажити підключення до GitHub"
 
 msgid "Could not load your machines"
 msgstr "Не вдалося завантажити ваші комп'ютери"
@@ -8265,9 +8280,6 @@ msgstr "Відпустіть, щоб прикріпити"
 
 msgid "Drop to import"
 msgstr "Відпустіть, щоб імпортувати"
-
-msgid "Drop to pin"
-msgstr "Відпустіть, щоб закріпити"
 
 msgid "Drop to unpin"
 msgstr "Відпустіть, щоб відкріпити"
@@ -12548,9 +12560,6 @@ msgstr "Керувати тарифом"
 msgid "Manage plugins…"
 msgstr "Керувати плагінами…"
 
-msgid "Manage sessions"
-msgstr "Керувати сеансами"
-
 msgid "Manage tasks from Slack conversations."
 msgstr "Керуйте завданнями з розмов у Slack."
 
@@ -14086,9 +14095,6 @@ msgstr "Мені не підходить жодна роль. Чи варто в
 
 msgid "No runs yet"
 msgstr "Запусків ще немає"
-
-msgid "No saved workspaces"
-msgstr "Немає збережених робочих просторів"
 
 msgid "No screenshots yet"
 msgstr "Знімків екрана ще немає"
@@ -21696,6 +21702,9 @@ msgstr "З'єднання закрито"
 msgid "The connection was lost."
 msgstr "З’єднання втрачено."
 
+msgid "The current build has no template to build on; restore an earlier build, then build again"
+msgstr "Поточна збірка не має шаблону, на основі якого можна збирати; відновіть попередню збірку, а потім зберіть знову"
+
 msgid "The current prompt will be replaced with the selected version. A new \"Restored\" entry will be added to history so you can undo this."
 msgstr "Поточний промпт буде замінено вибраною версією. До історії буде додано новий запис «Відновлено», тож ви зможете це скасувати."
 
@@ -22048,6 +22057,9 @@ msgstr "Команда"
 msgid "The team invitation has either expired or doesn't exist. Request a new link from the team owner or check the URL to make sure it is entered correctly."
 msgstr "Термін дії запрошення до команди минув, або його не існує. Попросіть нове посилання у власника команди або перевірте, чи правильно введено URL."
 
+msgid "The template for new workspaces could not be made; the current build was kept"
+msgstr "Не вдалося створити шаблон для нових робочих просторів; поточну збірку збережено"
+
 msgid "The title shows everywhere this page is listed and in its link preview."
 msgstr "Назва показується скрізь, де є ця сторінка, і в попередньому перегляді її посилання."
 
@@ -22301,6 +22313,9 @@ msgstr "У цьому середовищі немає репозиторіїв. 
 
 msgid "This environment opens {environmentRepository}, not {repository}"
 msgstr "Це середовище відкриває {environmentRepository}, а не {repository}"
+
+msgid "This environment's current build has no template for new workspaces. Restore an earlier build in the environment's history, then start the workspace again"
+msgstr "Поточна збірка цього середовища не має шаблону для нових робочих просторів. Відновіть попередню збірку в історії середовища, а потім знову запустіть робочий простір"
 
 msgid "this file"
 msgstr "цей файл"
@@ -22626,6 +22641,9 @@ msgstr "Цей робочий простір не використовувавс
 
 msgid "This workspace isn't on a host this app can reach."
 msgstr "Цей робочий простір розташований на хості, недоступному для застосунку."
+
+msgid "This workspace keeps its files on the old storage layout, so it cannot be saved as an environment. Start a new workspace and save that one instead"
+msgstr "Цей робочий простір зберігає файли в старій структурі сховища, тому його не можна зберегти як середовище. Запустіть новий робочий простір і збережіть його"
 
 msgid "This workspace may have been removed, or you no longer have access to it."
 msgstr "Можливо, цей робочий простір видалено або ви більше не маєте до нього доступу."
